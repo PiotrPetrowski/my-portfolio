@@ -65,6 +65,12 @@ section {
 article {
   padding: 4px 0;
 }
+.project-card {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #c5d5df;
+  border-radius: 8px;
+}
 
 li {
   margin-bottom: 8px;
