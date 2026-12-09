@@ -3,36 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
   <title>Портфолио Петра Саакяна</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Пётр Саакян — начинающий Front-End разработчик</h1>
   <header>
-    <nav>
-        <section>
-  <h2>Обо мне</h2>
-  <p>Меня зовут Пётр Саакян. Я изучаю Front-End разработку и учусь создавать сайты.</p>
-  <p>Мне интересно работать с HTML, CSS и JavaScript.</p>
-</section>
+    <h1>Пётр Саакян — начинающий Front-End разработчик</h1>
+    <p>Изучаю веб-разработку и создаю свои первые сайты.</p>
+
+    <nav aria-label="Главная навигация">
+      <ul>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
     </nav>
-    <section>
-  <h2>Навыки</h2>
-  <ul>
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>JavaScript</li>
-    <li>Git и GitHub</li>
-  </ul>
-</section>
-<section>
-  <h2>Контакты</h2>
-  <p>Email: ВПИШИ СВОЮ ПОЧТУ</p>
-  <p>
-    GitHub:
-    <a href="https://github.com/PiotrPetrowski">Мой профиль</a>
-  </p>
-</section>
   </header>
+
+  <main>
+    <section id="about">
+      <h2>Обо мне</h2>
+      <article>
+        <p>Меня зовут Пётр Саакян. Я изучаю Front-End разработку и учусь создавать сайты.</p>
+        <p>Мне интересно превращать идеи в удобные и понятные веб-страницы.</p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Навыки</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git и GitHub</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Контакты</h2>
+      <address>
+        Email: <a href="mailto:ТВОЙ_EMAIL">ТВОЙ_EMAIL</a><br>
+        GitHub: <a href="https://github.com/PiotrPetrowski">Профиль Петра на GitHub</a>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2026 Пётр Саакян. Портфолио начинающего Front-End разработчика.</small>
+  </footer>
 </body>
 </html>
